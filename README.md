@@ -4,7 +4,7 @@
 
 **Automatically print your online store's orders — A5 invoices and 80 mm thermal receipts — on your Windows PC. Built for WooCommerce stores. Free to download and use.**
 
-🇮🇷 [نسخهٔ فارسی](README.fa.md) · ⬇️ [**Download (Releases)**](../../releases/latest)
+⬇️ [**Download (Releases)**](../../releases/latest)
 
 PrintBridge Smart has two parts, both included in each release:
 
