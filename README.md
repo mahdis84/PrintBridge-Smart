@@ -10,7 +10,7 @@ PrintBridge Smart has two parts, both included in each release:
 
 | Part | What it does |
 |---|---|
-| **WordPress plugin** (`printbridge-smart-x.x.x.zip`) | Queues a print job when an order reaches the status you choose |
+| **WordPress plugin** (`printbridge-smart-1.5.09.4.zip`) | Queues a print job when an order reaches the status you choose |
 | **Windows app** (installer `.exe`) | Receives jobs instantly and prints them silently |
 
 ## Features
